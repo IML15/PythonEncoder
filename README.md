@@ -20,3 +20,23 @@ entire directories with a master password, preventing unauthorized access to pri
 environment. The author is not responsible for any misuse of the information presented herein.
 
 ---
+
+## 👾 Setup & Installation
+
+```bash
+# Create and activate a virtual environment
+python3 -m venv .venv
+source .venv/bin/activate    # Linux / macOS
+# .venv\Scripts\activate     # Windows
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
+## 💻 Usage
+
+```bash
+python src/PythonEncoder.py
+```
+
+The terminal shows the IML15 signature and then the encryption window opens.
