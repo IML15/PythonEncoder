@@ -1,3 +1,8 @@
+from firma_iml15 import mostrar_firma
+
+# Show the IML15 signature in the terminal as soon as the program starts
+mostrar_firma()
+
 import os
 import base64
 import customtkinter as ctk
@@ -5,7 +10,6 @@ from tkinter import messagebox
 from cryptography.fernet import Fernet
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
-from firma_iml15 import mostrar_firma
 
 ctk.set_appearance_mode("Dark")
 ctk.set_default_color_theme("blue")
@@ -72,9 +76,6 @@ def process_folder(action: str):
     except Exception as e:
         messagebox.showerror("Error", "Incorrect password or damaged files.")
 
-
-# Show the IML15 signature in the terminal before opening the window
-mostrar_firma()
 
 # --- GRAPHICAL USER INTERFACE DESIGN ---
 window = ctk.CTk()

@@ -23,6 +23,23 @@ environment. The author is not responsible for any misuse of the information pre
 
 ## 👾 Setup & Installation
 
+### 1. Tkinter (required by the graphical interface)
+
+The window uses Tkinter, which some Python installations do not include. If you get
+`ModuleNotFoundError: No module named '_tkinter'`, install it for your Python version:
+
+```bash
+# macOS (Python from Homebrew) — match your Python version, e.g. 3.14
+brew install python-tk@3.14
+
+# Debian / Ubuntu
+sudo apt install python3-tk
+```
+
+The official installers from python.org (Windows / macOS) already include it.
+
+### 2. Virtual environment and dependencies
+
 ```bash
 # Create and activate a virtual environment
 python3 -m venv .venv
